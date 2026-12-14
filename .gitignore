@@ -179,3 +179,16 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+# Local data and credentials
+.env.*
+config.json
+state/
+state.json
+*.jsonl
+*.db
+*.db-*
+*.sqlite*
+*.pem
+*.key
+secrets/
+credentials/
